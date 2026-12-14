@@ -1,0 +1,13 @@
+[submodule "l2/u-boot"]
+	path = l2/u-boot
+	url = https://github.com/u-boot/u-boot.git
+[submodule "l2/firmware"]
+	path = l2/firmware
+	url = https://github.com/raspberrypi/firmware.git
+[submodule "l2-uboot/u-boot"]
+	path = l2-uboot/u-boot
+	url = https://github.com/u-boot/u-boot.git
+[submodule "l2-uboot/firmware"]
+	path = l2-uboot/firmware
+	url = https://github.com/raspberrypi/firmware.git
+	branch = master
