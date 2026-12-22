@@ -1,0 +1,298 @@
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd083]
+[    0.000000] Linux version 6.18.70-v8-vakeesan+ (vakee@A17) (aarch64-linux-gcc.br_real (Buildroot 2021.11-12449-g1bef613319) 13.3.0, GNU ld (GNU Binutils) 2.41) #1 SMP PREEMPT Tue Dec 22 09:45:57 CET 2026
+[    0.000000] KASLR disabled due to lack of seed
+[    0.000000] Machine model: Raspberry Pi 4 Model B
+[    0.000000] earlycon: pl11 at MMIO32 0x00000000fe201000 (options '')
+[    0.000000] printk: legacy bootconsole [pl11] enabled
+[    0.000000] efi: UEFI not found.
+[    0.000000] Reserved memory: created CMA memory pool at 0x000000002c000000, size 64 MiB
+[    0.000000] OF: reserved mem: initialized node linux,cma, compatible id shared-dma-pool
+[    0.000000] OF: reserved mem: 0x000000002c000000..0x000000002fffffff (65536 KiB) map reusable linux,cma
+[    0.000000] NUMA: Faking a node at [mem 0x0000000000000000-0x000000003bffffff]
+[    0.000000] NODE_DATA(0) allocated [mem 0x3bddb4c0-0x3bdde23f]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000000000000-0x000000003bffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000000000000-0x000000003bffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000000000000-0x000000003bffffff]
+[    0.000000] On node 0, zone DMA: 16384 pages in unavailable ranges
+[    0.000000] percpu: Embedded 33 pages/cpu s96664 r8192 d30312 u135168
+[    0.000000] pcpu-alloc: s96664 r8192 d30312 u135168 alloc=33*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: Spectre-v2
+[    0.000000] CPU features: detected: Spectre-v3a
+[    0.000000] CPU features: detected: Spectre-v4
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: detected: ARM erratum 1742098
+[    0.000000] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Kernel command line: earlycon=pl011,mmio32,0xfe201000 console=ttyAMA0,115200 console=ttyS1,115200 loglevel=8
+[    0.000000] printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[    0.000000] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.000000] Fallback order for Node 0: 0 
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 245760
+[    0.000000] Policy zone: DMA
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] ftrace: allocating 47209 entries in 186 pages
+[    0.000000] ftrace: allocated 186 pages with 5 groups
+[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU event tracing is enabled.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] RCU Tasks: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] RCU Tasks Rude: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] RCU Tasks Trace: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GIC: Using split EOI/Deactivate mode
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.000000] arch_timer: cp15 timer running at 62.50MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000099] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.011282] Console: colour dummy device 80x25
+[    0.014268] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.014802] pid_max: default: 32768 minimum: 301
+[    0.017798] LSM: initializing lsm=capability
+[    0.021926] VFS: Disk quotas dquot_6.6.0
+[    0.022203] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.022995] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.023300] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.079981] rcu: Hierarchical SRCU implementation.
+[    0.080234] rcu: 	Max phase no-delay instances is 1000.
+[    0.082165] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    0.090301] EFI services will not be available.
+[    0.092717] smp: Bringing up secondary CPUs ...
+[    0.099279] Detected PIPT I-cache on CPU1
+[    0.100715] CPU1: Booted secondary processor 0x0000000001 [0x410fd083]
+[    0.107459] Detected PIPT I-cache on CPU2
+[    0.108018] CPU2: Booted secondary processor 0x0000000002 [0x410fd083]
+[    0.110716] Detected PIPT I-cache on CPU3
+[    0.111194] CPU3: Booted secondary processor 0x0000000003 [0x410fd083]
+[    0.111788] smp: Brought up 1 node, 4 CPUs
+[    0.113122] SMP: Total of 4 processors activated.
+[    0.113338] CPU: All CPU(s) started at EL2
+[    0.113865] CPU features: detected: 32-bit EL0 Support
+[    0.114036] CPU features: detected: 32-bit EL1 Support
+[    0.114251] CPU features: detected: CRC32 instructions
+[    0.114630] CPU features: detected: PMUv3
+[    0.125672] alternatives: applying system-wide alternatives
+[    0.162740] Memory: 861976K/983040K available (15040K kernel code, 2450K rwdata, 5148K rodata, 5696K init, 513K bss, 49976K reserved, 65536K cma-reserved)
+[    0.197839] devtmpfs: initialized
+[    0.237320] Enabled cp15_barrier support
+[    0.237995] Enabled setend support
+[    0.243522] posixtimers hash table entries: 2048 (order: 3, 32768 bytes, linear)
+[    0.244593] futex hash table entries: 1024 (65536 bytes on 1 NUMA nodes, total 64 KiB, linear).
+[    0.248380] 25488 pages in range for non-PLT usage
+[    0.248467] 517008 pages in range for PLT usage
+[    0.252708] pinctrl core: initialized pinctrl subsystem
+[    0.263623] DMI not present or invalid.
+[    0.291411] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.310946] DMA: preallocated 128 KiB GFP_KERNEL pool for atomic allocations
+[    0.313230] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.315186] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.315832] audit: initializing netlink subsys (disabled)
+[    0.320972] audit: type=2000 audit(0.292:1): state=initialized audit_enabled=0 res=1
+[    0.324721] thermal_sys: Registered thermal governor 'step_wise'
+[    0.325381] cpuidle: using governor menu
+[    0.327044] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.328931] ASID allocator initialised with 65536 entries
+[    0.332030] Serial: AMBA PL011 UART driver
+[    0.349774] /soc/interrupt-controller@40041000: Fixed dependency cycle(s) with /soc/interrupt-controller@40041000
+[    0.364472] bcm2835-mbox fe00b880.mailbox: mailbox enabled
+[    0.387582] raspberrypi-firmware soc:firmware: Attached to firmware from 1970-01-05T00:12:17, variant unknown
+[    0.391960] raspberrypi-firmware soc:firmware: Firmware hash is 0000000000000000000000000000000000000000
+[    0.429300] bcm2835-dma fe007000.dma-controller: DMA legacy API manager, dmachans=0x1
+[    0.440919] iommu: Default domain type: Translated
+[    0.441160] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.452931] SCSI subsystem initialized
+[    0.455432] usbcore: registered new interface driver usbfs
+[    0.456146] usbcore: registered new interface driver hub
+[    0.456530] usbcore: registered new device driver usb
+[    0.462616] pps_core: LinuxPPS API ver. 1 registered
+[    0.462826] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.463391] PTP clock support registered
+[    0.493419] vgaarb: loaded
+[    0.497382] clocksource: Switched to clocksource arch_sys_counter
+[    0.553849] NET: Registered PF_INET protocol family
+[    0.555701] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.566981] tcp_listen_portaddr_hash hash table entries: 512 (order: 1, 8192 bytes, linear)
+[    0.567678] TCP established hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.568261] TCP bind hash table entries: 8192 (order: 6, 262144 bytes, linear)
+[    0.568791] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.571855] MPTCP token hash table entries: 1024 (order: 3, 24576 bytes, linear)
+[    0.572570] UDP hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.573402] UDP-Lite hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.576067] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.581516] RPC: Registered named UNIX socket transport module.
+[    0.581800] RPC: Registered udp transport module.
+[    0.581946] RPC: Registered tcp transport module.
+[    0.582102] RPC: Registered tcp-with-tls transport module.
+[    0.582288] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.582648] PCI: CLS 0 bytes, default 64
+[    0.593725] kvm [1]: nv: 568 coarse grained trap handlers
+[    0.595595] kvm [1]: nv: 664 fine grained trap handlers
+[    0.596905] kvm [1]: IPA Size Limit: 44 bits
+[    0.606125] kvm [1]: vgic interrupt IRQ9
+[    0.607945] kvm [1]: Hyp nVHE mode initialized successfully
+[    3.693453] Initialise system trusted keyrings
+[    3.697991] workingset: timestamp_bits=42 max_order=18 bucket_order=0
+[    3.704693] NFS: Registering the id_resolver key type
+[    3.705695] Key type id_resolver registered
+[    3.705900] Key type id_legacy registered
+[    3.706533] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[    3.706872] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[    3.715171] Key type asymmetric registered
+[    3.715506] Asymmetric key parser 'x509' registered
+[    3.715985] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 246)
+[    3.717549] io scheduler mq-deadline registered
+[    3.717810] io scheduler kyber registered
+[    3.718330] io scheduler bfq registered
+[    3.740754] pinctrl-bcm2835 fe200000.gpio: GPIO_OUT persistence: yes
+[    3.744882] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 0 config (0 80)
+[    3.745827] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 1 config (0 81)
+[    3.746230] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 2 config (0 82)
+[    3.746600] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 3 config (0 83)
+[    3.746957] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 4 config (0 84)
+[    3.747303] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 5 config (0 85)
+[    3.747647] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 6 config (0 86)
+[    3.747991] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 7 config (0 87)
+[    3.763044] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 2 config (0 82)
+[    3.763669] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 2 config (0 82)
+[    3.764141] leds-gpio leds: probe with driver leds-gpio failed with error -5
+[    3.768250] ledtrig-cpu: registered to indicate activity on CPUs
+[    3.774892] bcm2708_fb soc:fb: FB found 1 display(s)
+[    3.797804] Console: switching to colour frame buffer device 100x30
+[    3.802758] bcm2708_fb soc:fb: Registered framebuffer for display 0, size 800x480
+[    3.820305] vc-mem: phys_addr:0x00000000 mem_base=0x00000000 mem_size:0x00000000(0 MiB)
+[    3.880244] brd: module loaded
+[    3.902922] loop: module loaded
+[    3.908780] Loading iSCSI transport class v2.0-870.
+[    3.922935] usbcore: registered new interface driver lan78xx
+[    3.923279] usbcore: registered new interface driver smsc95xx
+[    3.924464] dwc_otg: version 3.00a 10-AUG-2012 (platform bus)
+[    3.924836] dwc_otg: FIQ enabled
+[    3.924955] dwc_otg: NAK holdoff enabled
+[    3.925079] dwc_otg: FIQ split-transaction FSM enabled
+[    3.925565] Module dwc_common_port init
+[    3.930337] usbcore: registered new interface driver uas
+[    3.930902] usbcore: registered new interface driver usb-storage
+[    3.933917] mousedev: PS/2 mouse device common for all mice
+[    3.952860] sdhci: Secure Digital Host Controller Interface driver
+[    3.953116] sdhci: Copyright(c) Pierre Ossman
+[    3.954950] sdhci-pltfm: SDHCI platform and OF driver helper
+[    3.956512] hid: raw HID events driver (C) Jiri Kosina
+[    3.957964] usbcore: registered new interface driver usbhid
+[    3.958273] usbhid: USB HID core driver
+[    3.982892] hw perfevents: enabled with armv8_cortex_a72 PMU driver, 7 (0,8000003f) counters available
+[    3.990184] NET: Registered PF_PACKET protocol family
+[    3.993380] Key type dns_resolver registered
+[    4.054543] registered taskstats version 1
+[    4.057109] Loading compiled-in X.509 certificates
+[    4.082593] Demotion targets for Node 0: null
+[    4.083598] Key type .fscrypt registered
+[    4.083823] Key type fscrypt-provisioning registered
+[    4.121596] uart-pl011 fe201000.serial: there is not valid maps for state default
+[    4.127063] uart-pl011 fe201000.serial: cts_event_workaround enabled
+[    4.138988] fe201000.serial: ttyAMA1 at MMIO 0xfe201000 (irq = 32, base_baud = 0) is a PL011 rev3
+[    4.142284] serial serial0: tty port ttyAMA1 registered
+[    4.145559] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 5 config (0 85)
+[    4.146397] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 5 config (0 85)
+[    4.147022] reg-fixed-voltage regulator-cam1: setup of GPIO (default) failed: -5
+[    4.147080] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 4 config (0 84)
+[    4.147469] reg-fixed-voltage regulator-cam1: error -EIO: can't get GPIO
+[    4.148707] reg-fixed-voltage regulator-cam1: probe with driver reg-fixed-voltage failed with error -5
+[    4.148903] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 6 config (0 86)
+[    4.149996] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 4 config (0 84)
+[    4.150499] bcm2835-aux-uart fe215040.serial: there is not valid maps for state default
+[    4.151048] gpio-regulator regulator-sd-io-1v8: setup of GPIO (default) failed: -5
+[    4.151467] raspberrypi-exp-gpio soc:firmware:gpio: Failed to get GPIO 6 config (0 86)
+[    4.152293] gpio-regulator regulator-sd-io-1v8: probe with driver gpio-regulator failed with error -5
+[    4.152647] reg-fixed-voltage regulator-sd-vcc: setup of GPIO (default) failed: -5
+[    4.154125] reg-fixed-voltage regulator-sd-vcc: error -EIO: can't get GPIO
+[    4.154458] reg-fixed-voltage regulator-sd-vcc: probe with driver reg-fixed-voltage failed with error -5
+[    4.157827] bcm2835-aux-uart fe215040.serial: error -EINVAL: unable to register 8250 port
+[    4.158703] bcm2835-aux-uart fe215040.serial: probe with driver bcm2835-aux-uart failed with error -22
+[    4.164019] bcm2835-wdt bcm2835-wdt: Broadcom BCM2835 watchdog timer
+[    4.165426] bcm2835-power bcm2835-power: ASB register ID returned 0x00000000
+[    4.170456] mmc-bcm2835 fe300000.mmcnr: mmc_debug:0 mmc_debug2:0
+[    4.170784] mmc-bcm2835 fe300000.mmcnr: DMA channel allocated
+[    4.202150] of_cfs_init
+[    4.208126] of_cfs_init: OK
+[    4.216832] clk: Disabling unused clocks
+[    4.219083] PM: genpd: Disabling unused power domains
+[    4.227169] Warning: unable to open an initial console.
+[    4.228145] check access for rdinit=/init failed: -2, ignoring
+[    4.252288] /dev/root: Can't lookup blockdev
+[    4.252829] VFS: Cannot open root device "" or unknown-block(0,0): error -19
+[    4.253355] Please append a correct "root=" boot option; here are the available partitions:
+[    4.254019] 0100            4096 ram0 
+[    4.254120]  (driver?)
+[    4.254345] 0101            4096 ram1 
+[    4.254358]  (driver?)
+[    4.254538] 0102            4096 ram2 
+[    4.254549]  (driver?)
+[    4.254728] 0103            4096 ram3 
+[    4.254739]  (driver?)
+[    4.254915] 0104            4096 ram4 
+[    4.254926]  (driver?)
+[    4.255103] 0105            4096 ram5 
+[    4.255114]  (driver?)
+[    4.255298] 0106            4096 ram6 
+[    4.255310]  (driver?)
+[    4.255490] 0107            4096 ram7 
+[    4.255502]  (driver?)
+[    4.255678] 0108            4096 ram8 
+[    4.255688]  (driver?)
+[    4.255866] 0109            4096 ram9 
+[    4.255877]  (driver?)
+[    4.256054] 010a            4096 ram10 
+[    4.256064]  (driver?)
+[    4.256251] 010b            4096 ram11 
+[    4.256262]  (driver?)
+[    4.256441] 010c            4096 ram12 
+[    4.256451]  (driver?)
+[    4.256630] 010d            4096 ram13 
+[    4.256641]  (driver?)
+[    4.256819] 010e            4096 ram14 
+[    4.256829]  (driver?)
+[    4.257290] 010f            4096 ram15 
+[    4.257305]  (driver?)
+[    4.257591] List of all bdev filesystems:
+[    4.257719]  ext3
+[    4.257749]  ext2
+[    4.257814]  ext4
+[    4.257876]  vfat
+[    4.257938]  msdos
+[    4.258002]  f2fs
+[    4.258072] 
+[    4.258612] Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(0,0)
+[    4.259405] CPU: 3 UID: 0 PID: 1 Comm: swapper/0 Not tainted 6.18.70-v8-vakeesan+ #1 PREEMPT 
+[    4.259854] Hardware name: Raspberry Pi 4 Model B (DT)
+[    4.260314] Call trace:
+[    4.260642]  show_stack+0x20/0x38 (C)
+[    4.261583]  dump_stack_lvl+0x34/0x90
+[    4.261724]  dump_stack+0x18/0x28
+[    4.261835]  vpanic+0x2e4/0x330
+[    4.261941]  panic+0x68/0x70
+[    4.262037]  mount_root_generic+0x290/0x378
+[    4.262174]  mount_root+0x17c/0x348
+[    4.262296]  prepare_namespace+0x74/0x2b8
+[    4.262426]  kernel_init_freeable+0x378/0x3c0
+[    4.262561]  kernel_init+0x28/0x1f8
+[    4.262677]  ret_from_fork+0x10/0x20
+[    4.263085] SMP: stopping secondary CPUs
+[    4.263829] Kernel Offset: disabled
+[    4.263967] CPU features: 0x080000,04007800,40004000,0400421b
+[    4.264164] Memory Limit: none
+[    4.264708] ---[ end Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(0,0) ]---
+QEMU: Terminated
+

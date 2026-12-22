@@ -1,0 +1,10 @@
+[submodule "03-linux/linux"]
+	path = 03-linux/linux
+	url = https://github.com/raspberrypi/linux.git
+[submodule "03-linux/u-boot"]
+	path = 03-linux/u-boot
+	url = https://github.com/u-boot/u-boot.git
+[submodule "03-linux/firmware"]
+	path = 03-linux/firmware
+	url = https://github.com/raspberrypi/firmware.git
+	branch = master
